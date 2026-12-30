@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (_) { }
+  </script>
+
+  <title>Pushkar Rai — Backend Developer | PHP, Laravel &amp; Python </title>
+  <meta name="description"
+    content="Portfolio of Pushkar Rai, a B.Tech CSE student and Junior Backend Developer specializing in PHP, Laravel, MySQL, HTML5, CSS3, JavaScript, and Bootstrap. Open to entry-level PHP/Laravel and Junior Backend Developer roles.">
+  <meta name="author" content="Pushkar Rai">
+
+  <!-- Open Graph metadata for LinkedIn / profile sharing -->
+  <meta property="og:title" content="Pushkar Rai — Junior Backend Developer (PHP | Laravel | MySQL)">
+  <meta property="og:description"
+    content="Internships at WrdHrd Technologies and Codbos Software Solutions. Student Management, Task Management, and Admin Dashboard applications.">
+  <meta property="og:type" content="website">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3EPR%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="site-header sticky-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="#home">
+          <span class="brand-badge" aria-hidden="true">PR</span>
+          <span class="brand-text">Pushkar Rai</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" class="theme-toggle btn btn-sm" id="themeToggle" aria-label="Toggle color theme"
+            title="Switch light or dark theme">
+            <span class="theme-option theme-to-dark">
+              <i class="bi bi-moon-stars" aria-hidden="true"></i>
+              <span class="visually-hidden">Switch to dark theme</span>
+            </span>
+            <span class="theme-option theme-to-light">
+              <i class="bi bi-sun" aria-hidden="true"></i>
+              <span class="visually-hidden">Switch to light theme</span>
+            </span>
+          </button>
+
+          <a class="btn btn-primary btn-sm d-none d-sm-inline-flex align-items-center gap-1 rounded-pill px-3"
+            href="assets/docs/Pushkar-Rai-Resume.pdf" target="_blank" rel="noopener">
+            <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
+            <span>Resume</span>
+          </a>
+
+          <button class="navbar-toggler nav-toggler-btn" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation menu">
+            <i class="bi bi-list fs-4" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#credentials">Certificates</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-primary btn-sm d-inline-flex d-sm-none align-items-center gap-1 rounded-pill px-3 mb-2"
+            href="assets/docs/Pushkar-Rai-Resume.pdf" target="_blank" rel="noopener">
+            <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero-section" id="home" aria-labelledby="heroHeading">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="status-pill mb-3">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to entry-level PHP / Laravel &amp; Python Backend roles</span>
+            </div>
+
+            <h1 id="heroHeading" class="hero-title mb-3">
+              Hi, I'm <span class="text-gradient">Pushkar Rai</span>
+            </h1>
+
+            <p class="hero-role font-mono mb-3">
+             Backend Developer &middot; PHP &middot; Laravel &middot; Python
+            </p>
+
+            <p class="hero-lead mb-4">
+              B.Tech Computer Science &amp; Engineering student (2023–2027) building reliable, role-based web
+              applications with <strong>Laravel</strong>, <strong>PHP</strong>,<strong>MySQL</strong> and <strong> MySQL </strong> and ,<strong>Python</strong> —backed by
+              hands-on front-end skills in <strong>HTML5, CSS3, JavaScript, and Bootstrap</strong>.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#projects"
+                class="btn btn-primary btn-lg rounded-pill px-4 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-grid-1x2" aria-hidden="true"></i>
+                <span>View Projects</span>
+              </a>
+              <a href="assets/docs/Pushkar-Rai-Resume.pdf" download
+                class="btn btn-outline-accent btn-lg rounded-pill px-4 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-download" aria-hidden="true"></i>
+                <span>Download Resume PDF</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost btn-lg rounded-pill px-3 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                <span>Hire Me</span>
+              </a>
+            </div>
+
+            <ul class="hero-meta list-unstyled d-flex flex-wrap gap-x-4 gap-y-2 mb-3">
+              <li><i class="bi bi-geo-alt text-accent" aria-hidden="true"></i> Noida, New Delhi</li>
+              <li><i class="bi bi-mortarboard text-accent" aria-hidden="true"></i> AKTU &middot; B.Tech CSE (2023–2027)
+              </li>
+              <li><i class="bi bi-compass text-accent" aria-hidden="true"></i> Open to Relocation Across India</li>
+            </ul>
+
+            <div class="social-pills d-flex flex-wrap gap-2">
+              <!-- GITHUB LINK: Paste your profile URL in href="" OR once in SOCIAL_LINKS inside assets/js/main.js -->
+              <a href="" class="social-pill" data-social="github" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-github" aria-hidden="true"></i>
+                <span>GitHub</span>
+                <i class="bi bi-arrow-up-right small" aria-hidden="true"></i>
+              </a>
+              <!-- LINKEDIN LINK: Paste your profile URL in href="" OR once in SOCIAL_LINKS inside assets/js/main.js -->
+              <a href="" class="social-pill social-pill-linkedin" data-social="linkedin" target="_blank"
+                rel="noopener noreferrer">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+                <i class="bi bi-arrow-up-right small" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-card-stack">
+              <div class="dev-profile-card">
+                <div class="dev-card-header">
+                  <div class="terminal-dots" aria-hidden="true">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <span class="font-mono small text-secondary-token">pushkar-profile.php</span>
+                </div>
+
+                <!-- Monogram avatar slot (easy to swap with a portrait photo) -->
+                <div class="d-flex align-items-center gap-3 p-4 pb-3 border-bottom border-subtle">
+                  <div class="avatar-monogram" aria-hidden="true">PR</div>
+                  <div>
+                    <h2 class="h5 mb-0 fw-bold">Pushkar Rai</h2>
+                    <p class="small text-secondary-token mb-1">PHP / Laravel Developer</p>
+                    <span class="badge badge-soft-accent font-mono">B.Tech CSE '27</span>
+                  </div>
+                </div>
+
+                <pre class="code-preview mb-0" aria-label="Developer profile summary in PHP syntax"><code><span class="tok-kw">return</span> [
+  <span class="tok-str">'role'</span>     =&gt; <span class="tok-str">'Junior Backend Developer'</span>,
+  <span class="tok-str">'backend'</span>  =&gt; [<span class="tok-str">'PHP'</span>, <span class="tok-str">'Laravel'</span>, <span class="tok-str">'MySQL'</span>],
+  <span class="tok-str">'frontend'</span> =&gt; [<span class="tok-str">'HTML5'</span>, <span class="tok-str">'CSS3'</span>, <span class="tok-str">'JS'</span>, <span class="tok-str">'Bootstrap'</span>],
+  <span class="tok-str">'focus'</span>    =&gt; <span class="tok-str">'MVC, CRUD &amp; Role-Based Apps'</span>,
+  <span class="tok-str">'ready'</span>    =&gt; <span class="tok-bool">true</span>,
+];</code></pre>
+              </div>
+
+              <div class="row g-3 mt-1">
+                <div class="col-4">
+                  <div class="mini-stat-card">
+                    <span class="mini-stat-value">2</span>
+                    <span class="mini-stat-label">Internships</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mini-stat-card">
+                    <span class="mini-stat-value">4+</span>
+                    <span class="mini-stat-label">Apps &amp; UIs</span>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mini-stat-card">
+                    <span class="mini-stat-value">2</span>
+                    <span class="mini-stat-label">Verified Docs</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section class="section-pad surface-alt" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7 reveal">
+            <span class="section-eyebrow font-mono">// about-me</span>
+            <h2 id="aboutHeading" class="section-title mb-3">Focused on clean back-end logic &amp; practical web
+              interfaces</h2>
+            <p class="text-secondary-token mb-3">
+              I am a B.Tech Computer Science and Engineering student (2023–2027) at Dr. A.P.J. Abdul Kalam Technical
+              University (SHEAT Institute of Technology and Management). Through two software internships and
+              academic/independent projects, I have gained hands-on experience across both front-end and back-end web
+              development.
+            </p>
+            <p class="text-secondary-token mb-4">
+              My core focus is building maintainable CRUD applications and role-based workflows using <strong>PHP,
+                Laravel, MVC fundamentals, and MySQL</strong>—paired with responsive interfaces built in <strong>HTML5,
+                CSS3, JavaScript, and Bootstrap</strong>. I am actively looking for an entry-level PHP/Laravel Developer
+              or Junior Backend Developer opportunity where I can contribute to real production systems and continue
+              growing with an engineering team.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="highlight-box h-100">
+                  <i class="bi bi-layers text-accent fs-4 mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold mb-1">Full-Flow Web Delivery</h3>
+                  <p class="small text-secondary-token mb-0">From responsive Bootstrap front-ends to Laravel controllers
+                    and MySQL relational storage.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="highlight-box h-100">
+                  <i class="bi bi-shield-check text-accent fs-4 mb-2 d-inline-block" aria-hidden="true"></i>
+                  <h3 class="h6 fw-bold mb-1">Role-Based Applications</h3>
+                  <p class="small text-secondary-token mb-0">Experience designing separate flows for admins, teachers,
+                    students, and employee roles.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 reveal">
+            <div class="info-panel h-100">
+              <span class="section-eyebrow font-mono">// education</span>
+              <h3 class="h4 fw-bold mb-4">Academic Background</h3>
+
+              <div class="edu-item mb-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
+                  <h4 class="h6 fw-bold mb-0">B.Tech, Computer Science &amp; Engineering</h4>
+                  <span class="badge badge-soft-accent font-mono">2023–2027</span>
+                </div>
+                <p class="small mb-1 fw-medium">Dr. A.P.J. Abdul Kalam Technical University</p>
+                <p class="small text-secondary-token mb-0">SHEAT Institute of Technology and Management</p>
+              </div>
+
+              <div class="edu-item mb-0">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-1">
+                  <h4 class="h6 fw-bold mb-0">Intermediate (Class XII)</h4>
+                  <span class="badge badge-soft-neutral font-mono">2022–2023</span>
+                </div>
+                <p class="small text-secondary-token mb-0">Little Flower Children School, Mau</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section-pad" id="skills" aria-labelledby="skillsHeading">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5 reveal">
+          <span class="section-eyebrow font-mono">// technical-skills</span>
+          <h2 id="skillsHeading" class="section-title mb-2">Core Stack &amp; Engineering Tools</h2>
+          <p class="text-secondary-token mb-0">Grouped by how I build, store, and ship web applications.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-server" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Backend Development</h3>
+              <p class="small text-secondary-token mb-3">Server-side logic, MVC architecture, and database-driven CRUD
+                workflows.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">Laravel</span>
+                <span class="skill-chip">PHP</span>
+                <span class="skill-chip">CRUD Applications</span>
+                <span class="skill-chip">MVC Fundamentals</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-window-stack" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Frontend Development</h3>
+              <p class="small text-secondary-token mb-3">Clean, responsive interfaces and interactive client-side
+                behavior.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">HTML5</span>
+                <span class="skill-chip">CSS3</span>
+                <span class="skill-chip">JavaScript</span>
+                <span class="skill-chip">Bootstrap</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-database" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Database</h3>
+              <p class="small text-secondary-token mb-3">Structured record management, querying, and relational joins.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">MySQL</span>
+                <span class="skill-chip">SQL Queries</span>
+                <span class="skill-chip">Basic JOIN Operations</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Programming Languages</h3>
+              <p class="small text-secondary-token mb-3">Primary web scripting paired with foundational general-purpose
+                languages.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">PHP</span>
+                <span class="skill-chip">Python </span>
+                <span class="skill-chip">C++ (basic)</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-cpu" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Core Concepts</h3>
+              <p class="small text-secondary-token mb-3">Foundations that support structured problem-solving and clean
+                code.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">OOP Fundamentals</span>
+                <span class="skill-chip">Problem-Solving</span>
+                <span class="skill-chip">Basic DSA</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="skill-card h-100">
+              <div class="skill-icon-wrap mb-3"><i class="bi bi-tools" aria-hidden="true"></i></div>
+              <h3 class="h5 fw-bold mb-2">Developer &amp; AI Tools</h3>
+              <p class="small text-secondary-token mb-3">Modern editing, version control, and AI-assisted development
+                workflow.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <span class="skill-chip">VS Code</span>
+                <span class="skill-chip">Git</span>
+                <span class="skill-chip">GitHub</span>
+                <span class="skill-chip">Antigravity</span>
+                <span class="skill-chip">Cursor</span>
+                <span class="skill-chip">Codex</span>
+                <span class="skill-chip">Claude</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Experience -->
+    <section class="section-pad surface-alt" id="experience" aria-labelledby="expHeading">
+      <div class="container">
+        <div class="section-header mb-5 reveal">
+          <span class="section-eyebrow font-mono">// internship-experience</span>
+          <h2 id="expHeading" class="section-title mb-2">Industry Internships</h2>
+          <p class="text-secondary-token mb-0">Hands-on exposure with engineering teams across front-end and back-end
+            delivery.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="h5 fw-bold mb-1">Software Developer Intern</h3>
+                  <p class="mb-0 text-accent fw-semibold">
+                    <i class="bi bi-building" aria-hidden="true"></i> WrdHrd Technologies Pvt. Ltd. <span
+                      class="text-secondary-token fw-normal">&middot; Bengaluru</span>
+                  </p>
+                </div>
+                <span class="badge badge-soft-accent font-mono px-3 py-2">5 Jan 2026 – 4 Apr 2026</span>
+              </div>
+
+              <ul class="exp-list mb-3">
+                <li>Worked with the technical team on front-end, back-end, and general software development tasks.</li>
+                <li>Used HTML, CSS, and JavaScript for front-end development.</li>
+                <li>Used PHP, Laravel, and MySQL for back-end development.</li>
+              </ul>
+
+              <div
+                class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-3 border-top border-subtle">
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">Laravel</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">HTML / CSS / JS</span>
+                </div>
+                <button type="button"
+                  class="btn btn-sm btn-outline-accent rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                  data-modal-type="pdf" data-modal-src="assets/docs/WrdHrd-Internship-Offer-Letter.pdf"
+                  data-modal-title="WrdHrd Technologies — Internship Offer Letter"
+                  data-modal-caption="Software Developer Intern (5 Jan 2026 – 4 Apr 2026), issued 05/01/2026 and signed by Kuhu Krishna, Co-founder.">
+                  <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+                  <span>View Offer Letter</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+                <div>
+                  <h3 class="h5 fw-bold mb-1">Front-End Web Development Intern</h3>
+                  <p class="mb-0 text-accent fw-semibold">
+                    <i class="bi bi-building" aria-hidden="true"></i> Codbos Software Solutions Pvt. Ltd.
+                  </p>
+                </div>
+                <span class="badge badge-soft-neutral font-mono px-3 py-2">20 Aug 2025 – 4 Oct 2025 (45 days)</span>
+              </div>
+
+              <ul class="exp-list mb-3">
+                <li>Completed a 45-day internship focused on front-end web development.</li>
+                <li>Gained practical experience in front-end development activities and building web interfaces.</li>
+              </ul>
+
+              <div
+                class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-3 border-top border-subtle">
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Bootstrap</span>
+                </div>
+                <button type="button"
+                  class="btn btn-sm btn-outline-accent rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                  data-modal-type="image" data-modal-src="assets/images/codbos-certificate.jpg"
+                  data-modal-title="Codbos Software Solutions — Internship Certificate"
+                  data-modal-caption="Awarded to Pushkar Rai (SHEAT Institute of Technology and Management) for completing the 45-day Front End Web Development internship (20 Aug 2025 – 4 Oct 2025).">
+                  <i class="bi bi-award" aria-hidden="true"></i>
+                  <span>View Certificate</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & UI Showcase -->
+    <section class="section-pad" id="projects" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+          <div class="section-header mb-0">
+            <span class="section-eyebrow font-mono">// featured-projects</span>
+            <h2 id="projectsHeading" class="section-title mb-2">Projects &amp; Dashboard Previews</h2>
+            <p class="text-secondary-token mb-0">Real applications and interface screenshots from my resume and project
+              work.</p>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by stack">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="backend" aria-pressed="false">Laravel / PHP</button>
+            <button type="button" class="filter-btn" data-filter="frontend" aria-pressed="false">Frontend / UI</button>
+          </div>
+        </div>
+
+        <div class="row g-4" id="projectsGrid">
+          <!-- Project 1: Student Management Application (with real screenshot) -->
+          <div class="col-lg-6 project-item reveal" data-category="backend">
+            <article class="project-card h-100">
+              <div class="project-media-wrap">
+                <img src="assets/images/school-manager-dashboard.png"
+                  alt="School Manager Dashboard showing Total Students 1,248, Teaching Staff 86, Present Today 1,196, Attendance Rate 95.8%, recent activity table, and announcements panel"
+                  class="project-thumb" loading="lazy" width="1280" height="610">
+                <button type="button" class="media-expand-btn" data-modal-type="image"
+                  data-modal-src="assets/images/school-manager-dashboard.png"
+                  data-modal-title="Student Management Application — School Manager Dashboard"
+                  data-modal-caption="Role-based dashboard view showing student and teaching staff metrics, attendance overview, recent activity log, and announcements."
+                  aria-label="Enlarge Student Management Application screenshot">
+                  <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Student Management Application</h3>
+                  <span class="badge badge-soft-accent font-mono">Full Stack</span>
+                </div>
+                <p class="small text-secondary-token mb-3">
+                  Web application built to manage student records and school operations with role-based flows for admin,
+                  teacher, and student users.
+                </p>
+                <ul class="project-bullets small mb-4">
+                  <li>Back-end logic implemented in Laravel with MySQL for record storage.</li>
+                  <li>Role-based navigation and workflows for admin, teacher, and student accounts.</li>
+                  <li>School manager overview tracking students, staff, attendance, and announcements.</li>
+                </ul>
+                <div class="mt-auto">
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">Laravel</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">Role-Based Auth</span>
+                  </div>
+                  <div class="project-actions pt-3 border-top border-subtle d-flex flex-wrap align-items-center gap-2">
+                    <!-- LIVE LINK: Replace href="" with your deployed server URL, e.g. href="https://your-student-app.com" -->
+                    <a href="" class="btn btn-sm btn-live-link rounded-pill px-3 d-inline-flex align-items-center gap-2"
+                      data-live-link data-project-name="Student Management Application" target="_blank" rel="noopener">
+                      <span class="live-dot" aria-hidden="true"></span>
+                      <span class="live-label">Live Link</span>
+                      <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                    <button type="button"
+                      class="btn btn-sm btn-outline-accent rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                      data-modal-type="image" data-modal-src="assets/images/school-manager-dashboard.png"
+                      data-modal-title="Student Management Application — School Manager Dashboard"
+                      data-modal-caption="Role-based dashboard view showing student and teaching staff metrics, attendance overview, recent activity log, and announcements.">
+                      <i class="bi bi-image" aria-hidden="true"></i>
+                      <span>Screenshot</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2: Admin Dashboard (uploaded screenshot) -->
+          <div class="col-lg-6 project-item reveal" data-category="backend frontend">
+            <article class="project-card h-100">
+              <div class="project-media-wrap">
+                <img src="assets/images/admin-dashboard.png"
+                  alt="Admin dashboard interface for managing employee accounts across an inventory system, displaying Managers, Sales staff, Storekeepers, Purchase officers, and Admins"
+                  class="project-thumb" loading="lazy" width="1280" height="610">
+                <button type="button" class="media-expand-btn" data-modal-type="image"
+                  data-modal-src="assets/images/admin-dashboard.png"
+                  data-modal-title="Admin Dashboard — Employee & Inventory Role Management"
+                  data-modal-caption="Administration interface screenshot showing role counts and account directory cards for Managers, Sales staff, Storekeepers, Purchase officers, and Admins."
+                  aria-label="Enlarge Admin Dashboard screenshot">
+                  <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>
+                  <span>Preview</span>
+                </button>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Admin Dashboard &mdash; Inventory Roles</h3>
+                  <span class="badge badge-soft-accent font-mono">Dashboard UI</span>
+                </div>
+                <p class="small text-secondary-token mb-3">
+                  Administration dashboard interface designed to manage employee accounts and view structured
+                  information across an inventory system.
+                </p>
+                <ul class="project-bullets small mb-4">
+                  <li>Live summary cards across five roles: Managers, Sales staff, Storekeepers, Purchase officers, and
+                    Admins.</li>
+                  <li>Directory action cards with account counts and quick manager creation flow.</li>
+                  <li>Clean, high-contrast layout structured for fast administrative scanning.</li>
+                </ul>
+                <div class="mt-auto">
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-tag">Dashboard UI</span>
+                    <span class="tech-tag">PHP / Laravel</span>
+                    <span class="tech-tag">HTML5 &amp; CSS3</span>
+                    <span class="tech-tag">Role Management</span>
+                  </div>
+                  <div class="project-actions pt-3 border-top border-subtle d-flex flex-wrap align-items-center gap-2">
+                    <!-- LIVE LINK: Replace href="" with your deployed server URL, e.g. href="https://your-admin-dashboard.com" -->
+                    <a href="" class="btn btn-sm btn-live-link rounded-pill px-3 d-inline-flex align-items-center gap-2"
+                      data-live-link data-project-name="Admin Dashboard — Inventory Roles" target="_blank"
+                      rel="noopener">
+                      <span class="live-dot" aria-hidden="true"></span>
+                      <span class="live-label">Live Link</span>
+                      <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                    <button type="button"
+                      class="btn btn-sm btn-outline-accent rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                      data-modal-type="image" data-modal-src="assets/images/admin-dashboard.png"
+                      data-modal-title="Admin Dashboard — Employee & Inventory Role Management"
+                      data-modal-caption="Administration interface screenshot showing role counts and account directory cards for Managers, Sales staff, Storekeepers, Purchase officers, and Admins.">
+                      <i class="bi bi-image" aria-hidden="true"></i>
+                      <span>Screenshot</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3: Task Management Application -->
+          <div class="col-lg-6 project-item reveal" data-category="backend">
+            <article class="project-card h-100">
+              <div class="project-visual-card visual-laravel" aria-hidden="true">
+                <div class="visual-label font-mono">APP ARCHITECTURE</div>
+                <div class="arch-flow">
+                  <span class="arch-node">UI Forms</span>
+                  <i class="bi bi-arrow-right"></i>
+                  <span class="arch-node arch-node-accent">Laravel MVC</span>
+                  <i class="bi bi-arrow-right"></i>
+                  <span class="arch-node">MySQL DB</span>
+                </div>
+                <div class="visual-meta font-mono">Create &middot; Organize &middot; Track &middot; Update</div>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Task Management Application</h3>
+                  <span class="badge badge-soft-accent font-mono">Backend App</span>
+                </div>
+                <p class="small text-secondary-token mb-3">
+                  Web application to create, organize, and manage tasks with structured server-side workflows and
+                  persistent MySQL storage.
+                </p>
+                <ul class="project-bullets small mb-4">
+                  <li>Built back-end routes, controllers, and CRUD workflows using Laravel.</li>
+                  <li>Used MySQL database tables for reliable task creation and retrieval.</li>
+                  <li>Focused on straightforward task organization and clean data flow.</li>
+                </ul>
+                <div class="mt-auto">
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">Laravel</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">CRUD</span>
+                  </div>
+                  <div class="project-actions pt-3 border-top border-subtle d-flex flex-wrap align-items-center gap-2">
+                    <!-- LIVE LINK: Replace href="" with your deployed server URL, e.g. href="https://your-task-app.com" -->
+                    <a href="" class="btn btn-sm btn-live-link rounded-pill px-3 d-inline-flex align-items-center gap-2"
+                      data-live-link data-project-name="Task Management Application" target="_blank" rel="noopener">
+                      <span class="live-dot" aria-hidden="true"></span>
+                      <span class="live-label">Live Link</span>
+                      <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4: Shrirai Buildcon Website -->
+          <div class="col-lg-6 project-item reveal" data-category="frontend">
+            <article class="project-card h-100">
+              <div class="project-visual-card visual-frontend" aria-hidden="true">
+                <div class="visual-label font-mono">RESPONSIVE BUSINESS SITE</div>
+                <div class="wireframe-preview">
+                  <div class="wf-bar"></div>
+                  <div class="wf-hero"></div>
+                  <div class="wf-cols">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="visual-meta font-mono">Shrirai Buildcon &middot; Bootstrap Grid</div>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Shrirai Buildcon Website</h3>
+                  <span class="badge badge-soft-neutral font-mono">Frontend</span>
+                </div>
+                <p class="small text-secondary-token mb-3">
+                  Business website built with core front-end technologies to clearly present company information,
+                  layout, and content across devices.
+                </p>
+                <ul class="project-bullets small mb-4">
+                  <li>Structured semantic sections to showcase business content clearly.</li>
+                  <li>Styled using CSS3 and Bootstrap responsive grid components.</li>
+                  <li>Added client-side interactivity with JavaScript.</li>
+                </ul>
+                <div class="mt-auto">
+                  <div class="d-flex flex-wrap gap-2 mb-3">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Bootstrap</span>
+                  </div>
+                  <div class="project-actions pt-3 border-top border-subtle d-flex flex-wrap align-items-center gap-2">
+                    <!-- LIVE LINK: Replace href="" with your deployed server URL, e.g. href="https://shrirai-buildcon.com" -->
+                    <a href="" class="btn btn-sm btn-live-link rounded-pill px-3 d-inline-flex align-items-center gap-2"
+                      data-live-link data-project-name="Shrirai Buildcon Website" target="_blank" rel="noopener">
+                      <span class="live-dot" aria-hidden="true"></span>
+                      <span class="live-label">Live Link</span>
+                      <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates & Verified Credentials -->
+    <section class="section-pad surface-alt" id="credentials" aria-labelledby="credHeading">
+      <div class="container">
+        <div class="section-header text-center mx-auto mb-5 reveal">
+          <span class="section-eyebrow font-mono">// certificates-and-letters</span>
+          <h2 id="credHeading" class="section-title mb-2">Certificates &amp; Internship Documents</h2>
+          <p class="text-secondary-token mb-0">Verified internship certificate and official offer letter ready for
+            recruiter review.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Codbos Certificate -->
+          <div class="col-md-6 reveal">
+            <article class="cred-card h-100 d-flex flex-column">
+              <div class="cred-media-wrap">
+                <img src="assets/images/codbos-certificate.jpg"
+                  alt="Internship Certificate from Codbos Software Solutions Pvt. Ltd. certifying Pushkar Rai from SHEAT Institute of Technology and Management completed 45 days of internship from 20 Aug 2025 to 4 Oct 2025 on Front End Web Development"
+                  class="cred-img" loading="lazy" width="1200" height="850">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Internship Completion Certificate</h3>
+                  <span class="badge badge-soft-success font-mono">Verified</span>
+                </div>
+                <p class="small text-accent fw-semibold mb-1">Codbos Software Solutions Pvt. Ltd.</p>
+                <p class="small text-secondary-token mb-4">
+                  45-day internship on Front End Web Development (20 Aug 2025 – 4 Oct 2025). Signed by Bipin Yadav, CEO
+                  &amp; Director.
+                </p>
+                <div class="mt-auto d-flex flex-wrap gap-2">
+                  <button type="button"
+                    class="btn btn-primary btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                    data-modal-type="image" data-modal-src="assets/images/codbos-certificate.jpg"
+                    data-modal-title="Codbos Software Solutions — Internship Certificate"
+                    data-modal-caption="Front End Web Development (20 Aug 2025 – 4 Oct 2025) · Signed by Bipin Yadav, CEO & Director.">
+                    <i class="bi bi-zoom-in" aria-hidden="true"></i>
+                    <span>View Full Size</span>
+                  </button>
+                  <a href="assets/images/codbos-certificate.jpg" download="Pushkar-Rai-Codbos-Certificate.jpg"
+                    class="btn btn-outline-accent btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1">
+                    <i class="bi bi-download" aria-hidden="true"></i>
+                    <span>Download</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- WrdHrd Offer Letter -->
+          <div class="col-md-6 reveal">
+            <article class="cred-card h-100 d-flex flex-column">
+              <div class="cred-doc-preview">
+                <div class="doc-sheet">
+                  <div class="doc-sheet-head">
+                    <span class="doc-brand">WRDHRD</span>
+                    <span class="font-mono small text-muted">05/01/2026</span>
+                  </div>
+                  <p class="doc-sheet-title mb-2">INTERNSHIP OFFER LETTER</p>
+                  <p class="doc-sheet-line"><strong>To:</strong> Pushkar Rai</p>
+                  <p class="doc-sheet-line"><strong>Role:</strong> Software Developer Intern</p>
+                  <p class="doc-sheet-line"><strong>Duration:</strong> 5 Jan 2026 – 4 Apr 2026</p>
+                  <p class="doc-sheet-line mb-3"><strong>Company:</strong> WrdHrd Technologies Pvt. Ltd., Bengaluru</p>
+                  <div class="doc-sheet-sig">
+                    <span>Kuhu Krishna</span>
+                    <small>Co-founder, WrdHrd</small>
+                  </div>
+                </div>
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h3 class="h5 fw-bold mb-0">Internship Offer Letter</h3>
+                  <span class="badge badge-soft-accent font-mono">PDF Document</span>
+                </div>
+                <p class="small text-accent fw-semibold mb-1">WrdHrd Technologies Pvt. Ltd.</p>
+                <p class="small text-secondary-token mb-4">
+                  Full-time Software Developer Intern offer (5 Jan 2026 – 4 Apr 2026), CIN: U72900KA2021PTC155477.
+                  Includes post-period conversion review.
+                </p>
+                <div class="mt-auto d-flex flex-wrap gap-2">
+                  <button type="button"
+                    class="btn btn-primary btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1"
+                    data-modal-type="pdf" data-modal-src="assets/docs/WrdHrd-Internship-Offer-Letter.pdf"
+                    data-modal-title="WrdHrd Technologies — Internship Offer Letter"
+                    data-modal-caption="Software Developer Intern (5 Jan 2026 – 4 Apr 2026) · Issued 05/01/2026 · Signed by Kuhu Krishna, Co-founder.">
+                    <i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>
+                    <span>Preview PDF</span>
+                  </button>
+                  <a href="assets/docs/WrdHrd-Internship-Offer-Letter.pdf" target="_blank" rel="noopener"
+                    class="btn btn-outline-accent btn-sm rounded-pill px-3 d-inline-flex align-items-center gap-1">
+                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    <span>Open PDF</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-pad" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal">
+            <span class="section-eyebrow font-mono">// get-in-touch</span>
+            <h2 id="contactHeading" class="section-title mb-3">Let's build something reliable together</h2>
+            <p class="text-secondary-token mb-4">
+              I'm currently open to entry-level <strong>PHP/Laravel Developer</strong> and <strong>Junior Backend
+                Developer</strong> opportunities, internships, and collaborative web projects. Reach out directly by
+              email, phone, or the message form.
+            </p>
+
+            <div class="contact-list d-flex flex-column gap-3 mb-4">
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-envelope"></i></span>
+                <div class="flex-grow-1 min-w-0">
+                  <span class="small text-secondary-token d-block">Email</span>
+                  <a href="mailto:raipushkar099@gmail.com" class="fw-semibold text-break">raipushkar099@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn-sm btn-copy" data-copy="raipushkar099@gmail.com"
+                  aria-label="Copy email address">
+                  <i class="bi bi-copy" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-telephone"></i></span>
+                <div class="flex-grow-1 min-w-0">
+                  <span class="small text-secondary-token d-block">Phone / WhatsApp</span>
+                  <a href="tel:+916306249610" class="fw-semibold">+91 6306249610</a>
+                </div>
+                <button type="button" class="btn btn-sm btn-copy" data-copy="+916306249610"
+                  aria-label="Copy phone number">
+                  <i class="bi bi-copy" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></span>
+                <div class="flex-grow-1 min-w-0">
+                  <span class="small text-secondary-token d-block">Location</span>
+                  <span class="fw-semibold d-block">Noida, New Delhi</span>
+                  <span class="small text-accent fw-medium">Open to Relocation Across India</span>
+                </div>
+              </div>
+
+              <a href="" class="contact-item contact-item-link" data-social="github" target="_blank"
+                rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-github"></i></span>
+                <div class="flex-grow-1 min-w-0">
+                  <span class="small text-secondary-token d-block">GitHub</span>
+                  <span class="fw-semibold text-break" data-social-label="github">Add your GitHub URL</span>
+                </div>
+                <i class="bi bi-box-arrow-up-right text-secondary-token" aria-hidden="true"></i>
+              </a>
+
+              <a href="" class="contact-item contact-item-link" data-social="linkedin" target="_blank"
+                rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="bi bi-linkedin"></i></span>
+                <div class="flex-grow-1 min-w-0">
+                  <span class="small text-secondary-token d-block">LinkedIn</span>
+                  <span class="fw-semibold text-break" data-social-label="linkedin">Add your LinkedIn URL</span>
+                </div>
+                <i class="bi bi-box-arrow-up-right text-secondary-token" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <a href="assets/docs/Pushkar-Rai-Resume.pdf" download
+                class="btn btn-primary rounded-pill px-4 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-file-earmark-arrow-down" aria-hidden="true"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="mailto:raipushkar099@gmail.com?subject=Hiring%20Inquiry%20%E2%80%94%20Pushkar%20Rai"
+                class="btn btn-outline-accent rounded-pill px-4 d-inline-flex align-items-center gap-2">
+                <i class="bi bi-send" aria-hidden="true"></i>
+                <span>Email Directly</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <div class="contact-form-card">
+              <h3 class="h4 fw-bold mb-1">Send a Quick Message</h3>
+              <p class="small text-secondary-token mb-4">Fill in your details below to compose a pre-filled email
+                directly to Pushkar.</p>
+
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6 field">
+                    <label for="senderName" class="form-label fw-medium">Your Name <span class="text-danger"
+                        aria-hidden="true">*</span></label>
+                    <input type="text" id="senderName" name="name" class="form-control" required minlength="2"
+                      autocomplete="name" placeholder="Recruiter / Hiring Manager" data-error="senderNameError">
+                    <div id="senderNameError" class="error-msg">
+                      <span role="img" aria-label="Error">&#9888;</span> Please enter your name (at least 2 characters).
+                    </div>
+                  </div>
+
+                  <div class="col-sm-6 field">
+                    <label for="senderEmail" class="form-label fw-medium">Your Email <span class="text-danger"
+                        aria-hidden="true">*</span></label>
+                    <span id="senderEmailHint" class="field-hint">Format: name@company.com</span>
+                    <input type="email" id="senderEmail" name="email" class="form-control" required autocomplete="email"
+                      placeholder="you@company.com" aria-describedby="senderEmailHint" data-error="senderEmailError">
+                    <div id="senderEmailError" class="error-msg">
+                      <span role="img" aria-label="Error">&#9888;</span> Enter a valid email address in the format
+                      name@company.com.
+                    </div>
+                  </div>
+
+                  <div class="col-12 field">
+                    <label for="senderSubject" class="form-label fw-medium">Role / Subject <span class="text-danger"
+                        aria-hidden="true">*</span></label>
+                    <input type="text" id="senderSubject" name="subject" class="form-control" required minlength="3"
+                      placeholder="e.g., Junior Laravel Developer Opportunity" data-error="senderSubjectError">
+                    <div id="senderSubjectError" class="error-msg">
+                      <span role="img" aria-label="Error">&#9888;</span> Please add a short subject (at least 3
+                      characters).
+                    </div>
+                  </div>
+
+                  <div class="col-12 field">
+                    <label for="senderMessage" class="form-label fw-medium">Message <span class="text-danger"
+                        aria-hidden="true">*</span></label>
+                    <textarea id="senderMessage" name="message" class="form-control" rows="4" required minlength="10"
+                      placeholder="Share details about the role, company, or project..."
+                      data-error="senderMessageError"></textarea>
+                    <div id="senderMessageError" class="error-msg">
+                      <span role="img" aria-label="Error">&#9888;</span> Please include a message of at least 10
+                      characters.
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap align-items-center gap-3 pt-1">
+                    <button type="submit"
+                      class="btn btn-primary rounded-pill px-4 py-2 d-inline-flex align-items-center gap-2">
+                      <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+                      <span>Open in Email App</span>
+                    </button>
+                    <span id="formStatus" class="small text-success-token fw-medium" role="status"
+                      aria-live="polite"></span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer border-top border-subtle">
+    <div class="container py-4">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          <span class="fw-bold">Pushkar Rai</span>
+          <span class="text-secondary-token small ms-2">&middot; Junior Backend Developer (PHP | Laravel | MySQL)</span>
+        </div>
+        <div class="d-flex flex-wrap align-items-center gap-3 small">
+          <a href="#home">Top</a>
+          <a href="#projects">Projects</a>
+          <a href="#credentials">Certificates</a>
+          <a href="assets/docs/Pushkar-Rai-Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+          <a href="" class="footer-social-link d-inline-flex align-items-center gap-1" data-social="github"
+            target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="" class="footer-social-link d-inline-flex align-items-center gap-1" data-social="linkedin"
+            target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-linkedin" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+          <span class="text-secondary-token">&copy; <span id="currentYear">2026</span> Pushkar Rai</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Screenshots, Certificate & Offer Letter PDF -->
+  <dialog id="previewDialog" class="preview-dialog" closedby="any" aria-labelledby="previewDialogTitle">
+    <div class="preview-dialog-shell">
+      <div class="preview-dialog-header">
+        <div>
+          <h1 id="previewDialogTitle" class="h6 fw-bold mb-0">Document Preview</h1>
+          <p id="previewDialogCaption" class="small text-secondary-token mb-0 mt-1"></p>
+        </div>
+        <form method="dialog" class="ms-3">
+          <button type="submit" class="btn btn-sm btn-close-dialog" aria-label="Close preview" autofocus>
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </form>
+      </div>
+      <div class="preview-dialog-body" id="previewDialogBody"></div>
+      <div class="preview-dialog-footer">
+        <a id="previewOpenNewTab" href="#" target="_blank" rel="noopener"
+          class="btn btn-sm btn-outline-accent rounded-pill px-3 d-inline-flex align-items-center gap-1">
+          <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+          <span>Open in New Tab</span>
+        </a>
+        <a id="previewDownloadLink" href="#" download
+          class="btn btn-sm btn-primary rounded-pill px-3 d-inline-flex align-items-center gap-1">
+          <i class="bi bi-download" aria-hidden="true"></i>
+          <span>Download</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Toast feedback for copy actions -->
+  <div id="copyToast" class="copy-toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Custom App Script -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
